@@ -5,14 +5,16 @@ import food from 'public/assets/images/food.png';
 // import realestate from 'public/assets/images/realestate.png';
 import black from 'public/assets/images/black.png';
 import pacis from 'public/assets/images/pacis.png';
+import siginga from 'public/assets/images/siginga.png';
+import sil from 'public/assets/images/sil.png';
 // import down from 'public/assets/images/down.png';
-// import Telkom from 'public/assets/images/Telkom.png';
+import Telkom from 'public/assets/images/Telkom.png';
 import upp from 'public/assets/images/upp.png';
 import beha from 'public/assets/images/beha.png';
-import inchcape from 'public/assets/images/inchcape.png';
-import prudential from 'public/assets/images/prudential.png';
-import icea from 'public/assets/images/icea.png';
-// import swop from 'public/assets/images/swop.png';
+// import inchcape from 'public/assets/images/inchcape.png';
+// import prudential from 'public/assets/images/prudential.png';
+// import icea from 'public/assets/images/icea.png';
+import swop from 'public/assets/images/swop.png';
 import umi from 'public/assets/images/umi.png';
 import orthofit from 'public/assets/images/orthofit.png';
 import WorkTemp from './WorkTemp';
@@ -27,6 +29,14 @@ export default function Portfolio() {
       <div className="w-full">
         <div className="max-w-[1240px] mx-auto px-2 py-4">
           <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 2xl:grid-cols-4 gap-x-2">
+            <WorkTemp
+              title="UMi Digital Kenya"
+              image={umi}
+              webUrl="https://umi.co.ke/"
+              gitUrl="#"
+              languages="WordPress"
+            />
+
             <WorkTemp
               title="Beha Home Care"
               image={beha}
@@ -44,28 +54,12 @@ export default function Portfolio() {
             />
 
             <WorkTemp
-              title="UMi Digital Kenya"
-              image={umi}
-              webUrl="https://umi.co.ke/"
-              gitUrl="#"
-              languages="WordPress"
-            />
-
-            <WorkTemp
               title="Pacis Insurance Website"
               image={pacis}
               webUrl="https://www.pacisinsurance.com/"
               gitUrl="#"
               languages="WordPress"
             />
-
-            {/* <WorkTemp
-              title="Telkom Kenya Website"
-              image={Telkom}
-              webUrl="https://telkom.co.ke/"
-              gitUrl="#"
-              languages="WordPress"
-            /> */}
 
             <WorkTemp
               title="Urban Policy Platform Website"
@@ -76,67 +70,35 @@ export default function Portfolio() {
             />
 
             <WorkTemp
-              title="ICEA Kenya, Uganda and Tanzania Website"
-              image={icea}
-              webUrl="https://icealion.co.ke/"
+              title="Telkom Kenya Website"
+              image={Telkom}
+              webUrl="https://telkom.co.ke/"
               gitUrl="#"
               languages="WordPress"
             />
 
             <WorkTemp
-              title="Inchcape Kenya Website"
-              image={inchcape}
-              webUrl="https://inchcape.co.ke/"
-              gitUrl="#"
-              languages="WordPress"
-            />
-
-            <WorkTemp
-              title="Prudential Uganda Website"
-              image={prudential}
-              webUrl="https://www.prudential.ug/"
-              gitUrl="#"
-              languages="WordPress"
-            />
-
-            {/* <WorkTemp
-              title="The LawDown Africa Website"
-              image={down}
-              webUrl="https://thelawdownafrica.com/"
-              gitUrl="#"
-              languages="WordPress"
-            /> */}
-
-            {/* <WorkTemp
               title="Support for Widows and Orphans Programme"
               image={swop}
               webUrl="https://supportforwidowsandorphansprogramme.org/"
               gitUrl="#"
               languages="WordPress"
-            /> */}
-
-            {/* <WorkTemp
-              title="MangenyBuch E-Commerce Website"
-              image={book}
-              webUrl="https://mangeny-buch-react-web.vercel.app/"
-              gitUrl="https://github.com/PAULINE-ASHLEY/MangenyBuch-React-Web"
-              languages="React.js, Redux Toolkit, JSON and Tailwind CSS"
-            /> */}
-            {/* 
-            <WorkTemp
-              title="Real Paradise Website"
-              image={realestate}
-              webUrl="https://real-estate-react-web.vercel.app/"
-              gitUrl="https://github.com/PAULINE-ASHLEY/Real-Estate-React-Web"
-              languages="React.js, JSON and Tailwind CSS"
-            /> */}
+            />
 
             <WorkTemp
-              title="Black Woman Can Dashboard"
-              image={dashboard}
-              webUrl="https://admin-blackwomancan.vercel.app/"
+              title="Siginga Decor Ventures"
+              image={siginga}
+              webUrl="https://sigingadecorventure.co.ke/"
               gitUrl="#"
-              languages="React.js, JSON and Tailwind CSS"
+              languages="WordPress"
+            />
+
+            <WorkTemp
+              title="SIL Assessment"
+              image={sil}
+              webUrl="https://sil-assessment-flame.vercel.app/"
+              gitUrl="https://github.com/PAULINE-ASHLEY/SIL-Assessment"
+              languages=" React, Firebase, GitHub Actions, Vercel, Vitest, React Testing Library and ESLint"
             />
 
             <WorkTemp
@@ -153,6 +115,14 @@ export default function Portfolio() {
               webUrl="https://black-woman-can.vercel.app/"
               gitUrl="#"
               languages="React.js, Tailwind CSS and APIs"
+            />
+
+            <WorkTemp
+              title="Black Woman Can Dashboard"
+              image={dashboard}
+              webUrl="https://admin-blackwomancan.vercel.app/"
+              gitUrl="#"
+              languages="React.js, JSON and Tailwind CSS"
             />
           </div>
         </div>
